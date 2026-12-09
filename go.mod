@@ -2,7 +2,7 @@ module steamcli.local/steam
 
 go 1.26.0
 
-toolchain go1.27.1
+toolchain go1.27.5
 
 require (
 	github.com/andygrunwald/vdf v1.1.0
