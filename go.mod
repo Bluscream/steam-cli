@@ -7,7 +7,7 @@ toolchain go1.27.1
 require (
 	github.com/andygrunwald/vdf v1.1.0
 	github.com/gofrs/flock v0.13.1
-	github.com/jedib0t/go-pretty/v6 v6.8.3
+	github.com/jedib0t/go-pretty/v6 v6.9.6
 	github.com/rumblefrog/go-a2s v1.0.3
 	github.com/skip2/go-qrcode v0.0.0-20200617195104-da1b6568686e
 	github.com/spf13/cobra v1.10.2
